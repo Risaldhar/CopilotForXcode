@@ -1,0 +1,4 @@
+MRF_ID,Line_No,Item_Code,Description,Qty,UOM,Spec_Code,Drawing_No,Data_Sheet_No,Inspection_Class,QVD_Required,QA_Notes
+MRF-2025-07501,1,LS-001,"SOLAS-approved Lifebuoy Ring, orange",50,EA,SOLAS 74/96,GEN-DRW-001,DS-LS-001,A,Yes,Include conformity mark & UV test report
+MRF-2025-07502,1,STL-PR-HEB300,"HEB300 Beam, S275JR",120,M,EN 10025-2,PR-DRW-114,DS-STL-HEB300,B,Yes,Mill test certificate 3.1 required
+MRF-2025-07502,2,STL-PL-12,Plate 12mm S275JR,40,MT,EN 10025-2,PR-DRW-115,DS-STL-PL-12,B,Yes,Ultrasonic test as per EN10160 S1/E1
